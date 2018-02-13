@@ -25,6 +25,7 @@
 复杂性并不在通信/传输的原理中，而是在通过传输方式将协议本身编写的复杂性上，这已经通过UART，I2C，CAN形式化。一些问题：跟踪频道故障、请求重新传输、调度数据包，等等为资源充足的机器，是被TCP / IP协议实现。但是还有一个很重要的部分，就是写通信协议，这个协议是针对每个项目而特别要求的。其中一个解决方案就是编程过程的自动化。
 
 为此，像往常一样，需要创建一种语言（DSL），通过它形式化地描述该协议，然后创建一个程序，以所需的编程语言为基础，基于这个描述的源代码为各种目标平台生成。现成解决方案的例子有很多。
+
 <a href="https://developers.google.com/protocol-buffers/docs/overview">Protocol Buffers</a>
 
 <a href="https://capnproto.org/language.html">Cap’n Proto</a>
