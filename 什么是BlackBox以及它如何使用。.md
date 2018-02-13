@@ -49,13 +49,15 @@
 代码生成器本身决定用SCALA语言编写。以广为人知的JAVA语言作为协议描述的基础。为什么选择这种语言？很简单，JAVA有很多方便的SDK。原来有足够的语言结构来描述数据包中传输的数据类型，还有很多附加的特性，包括非常重要的网络拓扑结构。
 
 BlackBox使用以下编程语言生成源代码：**JAVA，C＃，C**。
-计划支持SWIFT。
+<br>计划支持**SWIFT**。
 
-目前，代码生成器BlackBox是像SaaS一样构建的。要获得生成和测试的代码是很有必要的：
+目前，代码生成器[**BlackBox**](https://github.com/cheblin/BlackBox)是像SaaS一样构建的。要获得生成和测试的代码是很有必要的：
 
-创建一个协议规范。实际上，这是java的常规来源。下面是一个例子，它是如何在HC08上通过蓝牙UART在STM8S103F3P6的板子上通过Android闪烁LED寻找一个演示项目的。当编写一个规范时，有必要连接到一个java项目的一组注释，描述数据特征和遵循一小套规则，描述分组，频道，主机，通信接口，网络拓扑验证规范是否成功编译，并将其源代码作为附件发送到邮件地址OneBlackBoxPlease@outlook.com。服务器定期从这个盒子中接收到规范，并检查它们的正确性。然后，以所需的编程语言生成规范中所要求的源代码。之后，创建了几个测试，并通过它们运行源代码。如果所有测试都成功，那么生成的代码，最后通过的测试以及使用有序API的示例将打包到归档中，并发送给收件人。如果发生错误，发件人将被通知可能的延迟，BlackBox支持服务正在处理遇到的困难。
+- 创建一个协议规范。实际上，这是java的常规来源。
+- [下面是一个例子](https://github.com/cheblin/BlackBox_LEDBlink_Demo/blob/master/org/unirail/demo/LedBlinkProject.java)，它是如何在HC08上通过蓝牙UART在STM8S103F3P6的板子上通过Android闪烁LED寻找[一个演示项目的](https://github.com/cheblin/BlackBox_LEDBlink_Demo)。当编写一个规范时，有必要连接到一个java项目的[一组注释，描述数据特征](https://github.com/cheblin/BlackBox/tree/master/org/unirail/BlackBox) 和遵循[一小套规则](http://www.unirail.org)，描述分组，频道，主机，通信接口，网络拓扑验证规范是否成功编译，并将其源代码作为附件发送到邮件地址**OneBlackBoxPlease@outlook.com**。
+- 服务器定期从这个盒子中接收到规范，并检查它们的正确性。然后，以所需的编程语言生成规范中所要求的源代码。之后，创建了几个测试，并通过它们运行源代码。如果所有测试都成功，那么生成的代码，最后通过的测试以及使用有序API的示例将打包到归档中，并发送给收件人。如果发生错误，发件人将被通知可能的延迟，BlackBox支持服务正在处理遇到的困难。
 
-在这里你可以找到一个生成代码的例子，在上面提到的带有android LED的演示控制项目中，这个代码的使用示例在STM8上组装的演示PCB上闪烁。
+[在这里你可以找到](https://github.com/cheblin/BlackBox_LEDBlink_Demo/tree/master/Generated)一个生成代码的例子，在上面提到的带有android LED的演示控制项目中，[这个代码的使用示例在](https://github.com/cheblin/BlackBox_LEDBlink_Demo/tree/master/Examples)STM8上组装的演示PCB上闪烁。
 使用BlackBox，您不仅可以在微控制器，移动设备之间建立通信，还可以在普通计算机之间建立通信。没有时间和精力的浪费这才是重要的。实际上，生成的BlackBox代码可以成为分布式应用程序的骨架。程序员只需添加处理程序到数据包的接收事件，以及创建包的逻辑，填充数据并发送给接收者。
 
 看看有多少项目可以通过遵循这个新的范例而受益。这里是广州人做的示波器DS212。如果将屏幕和控件移动到手机或平板电脑的侧面，您可以：
@@ -65,6 +67,6 @@ BlackBox使用以下编程语言生成源代码：**JAVA，C＃，C**。
 示波器本身变得更加紧凑，可以直接放置在测量位置，在10米以内通过蓝牙将结果显示在方便用户的地方。
 通过无线方式接收测量数据，我们可以更有效地使用示波器电池，这将更加节俭，因此我们获得了可靠的电隔离。
 
-另外，在为JAVA创建代码的同时，我也想到了如何缓解内置JAVA枚举概念的问题和缺点。通常，作为解决方案，Android程序员建议使用IntDef注释。
+另外，在为JAVA创建代码的同时，我也想到了如何缓解内置JAVA枚举概念的[问题和缺点](https://www.youtube.com/watch?v=Hzs6OBcvNQE&feature=youtu.be)。通常，作为解决方案，[Android程序员建议使用IntDef注释](href="https://developer.android.com/reference/android/support/annotation/IntDef.html)。
 
-有创造性地重新思考这个问题，我创建了我自己的解决方案 - SlimEnum。在JAVA代码生成过程中，它正在积极使用BlackBox。为了方便SlimEnum使用，我为IDEA / Android studio编写了一个插件，可以从Intellij仓库的插件部分安装。 SlimEnum的优点和特点将在稍后的单独文章中介绍。
+有创造性地重新思考这个问题，我创建了我自己的解决方案 - [**SlimEnum**](https://github.com/cheblin/SlimEnum)。在JAVA代码生成过程中，它正在积极使用BlackBox。为了方便SlimEnum使用，我为IDEA / Android studio编写了一个插件，可以从Intellij仓库的插件部分安装。
