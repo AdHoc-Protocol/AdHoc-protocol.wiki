@@ -54,7 +54,7 @@ BlackBox使用以下编程语言生成源代码：**JAVA，C＃，C**。
 目前，代码生成器[**BlackBox**](https://github.com/cheblin/BlackBox)是像SaaS一样构建的。要获得生成和测试的代码是很有必要的：
 
 - 创建一个协议规范。实际上，这是java的常规来源。
-- [下面是一个例子](https://github.com/cheblin/BlackBox_LEDBlink_Demo/blob/master/org/unirail/demo/LedBlinkProject.java)，它是如何在HC08上通过蓝牙UART在STM8S103F3P6的板子上通过Android闪烁LED寻找[一个演示项目的](https://github.com/cheblin/BlackBox_LEDBlink_Demo)。当编写一个规范时，有必要连接到一个java项目的[一组注释，描述数据特征](https://github.com/cheblin/BlackBox/tree/master/org/unirail/BlackBox) 和遵循[一小套规则](http://www.unirail.org)，描述分组，频道，主机，通信接口，网络拓扑验证规范是否成功编译，并将其源代码作为附件发送到邮件地址**OneBlackBoxPlease@outlook.com**。
+- [下面是一个例子](https://github.com/cheblin/BlackBox_LEDBlink_Demo/blob/master/org/unirail/demo/LedBlinkProject.java)，它是如何在HC08上通过蓝牙UART在STM8S103F3P6的板子上通过Android闪烁LED寻找[一个演示项目的](https://github.com/cheblin/BlackBox_LEDBlink_Demo)。当编写一个规范时，有必要连接到一个java项目的[一组注释，描述数据特征](https://github.com/cheblin/BlackBox/tree/master/org/unirail/BlackBox) 和遵循[一小套规则](http://www.unirail.org/?lang=zh-hans)，描述分组，频道，主机，通信接口，网络拓扑验证规范是否成功编译，并将其源代码作为附件发送到邮件地址**OneBlackBoxPlease@outlook.com**。
 - 服务器定期从这个盒子中接收到规范，并检查它们的正确性。然后，以所需的编程语言生成规范中所要求的源代码。之后，创建了几个测试，并通过它们运行源代码。如果所有测试都成功，那么生成的代码，最后通过的测试以及使用有序API的示例将打包到归档中，并发送给收件人。如果发生错误，发件人将被通知可能的延迟，BlackBox支持服务正在处理遇到的困难。
 
 [在这里你可以找到](https://github.com/cheblin/BlackBox_LEDBlink_Demo/tree/master/Generated)一个生成代码的例子，在上面提到的带有android LED的演示控制项目中，[这个代码的使用示例在](https://github.com/cheblin/BlackBox_LEDBlink_Demo/tree/master/Examples)STM8上组装的演示PCB上闪烁。
