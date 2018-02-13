@@ -16,8 +16,7 @@
 
 <a href="https://thrift.apache.org/docs/idl">Thrift</a>
 
-
-На сколько сложным может оказаться протокол обмена, можно оценить <a href="https://github.com/mavlink/mavlink/blob/master/message_definitions/v1.0/common.xml">по одному из дескрипторов</a>  протокола обмена с квадрокоптером. В данном примере в качестве языка описания протокола выбран XML.
+На сколько сложным может оказаться протокол обмена, можно оценить <a href="https://github.com/cheblin/MAVLink2BlackBox_Demo/blob/master/ardupilotmega/ardupilotmega.xml">по одному из дескрипторов</a> MAVLink  протокола обмена с квадрокоптером. В MAVLink в качестве языка описания протокола выбран XML. [А вот так выглядит информация из этого файл](https://github.com/cheblin/MAVLink2BlackBox_Demo/blob/master/ardupilotmega/ardupilotmega.java), но уже в формате BlackBox.
 
 Для микроконтроллеров, многие решения из мира больших машин, типа TCP/IP, в силу ограниченности ресурсов не применимы. Приходится вспоминать, и использовать <a href="https://en.wikipedia.org/wiki/Cyclic_redundancy_check">CRC</a>, <a href="https://web.cs.wpi.edu/~rek/Undergrad_Nets/C04/BitByteStuffing.pdf">Bit/Byte stuffing</a> , <a href="https://en.wikipedia.org/wiki/Endianness">Endianness</a>, а также учитывать многие другие, порой совсем неочевидные тонкости типа  <a href="https://www.youtube.com/watch?v=JijOpH75xG8">такого</a> или <a href="https://www.youtube.com/watch?v=mS-6n5yAjR0">такого</a>. Попытка решения проблемы, путем написания кода вручную, способна превратить творческую жизнь программиста в ад. Подобный тому, который был с поддержкой java script на разных браузерах. Только здесь разные языки на совершенно разных платформах. Даже небольшие изменения в уже отлаженный протокол, могут привести к очень длительному процессу отладки. 
 
